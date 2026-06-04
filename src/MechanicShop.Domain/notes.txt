@@ -1,0 +1,22 @@
+- Domain layer:
+    - entities:
+        - Customer
+        - employee
+        - car
+        - Repair Task
+        - service / Work order
+        - part
+        - bill / invoice
+        - order item
+        - refresh token
+
+    - rules:
+        - sealed classes
+        - read-only properties
+        - expose via private set only (if needed)
+        - tracking root entity only
+        - private constructor
+        - create via factory method
+        - modifying state via public methods with validation
+
+
